@@ -28,4 +28,4 @@ We conducted a rigorous comparison between two leading architectures:
 * **Visualization:** Seaborn, Matplotlib
 
 ---
-*Created by [Your Name]*
+*Created by Orel Atia*
